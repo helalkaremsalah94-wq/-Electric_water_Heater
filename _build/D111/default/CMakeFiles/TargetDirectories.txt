@@ -1,0 +1,4 @@
+C:/Users/star/OneDrive/Desktop/Electriic_Water_Heater/_build/D111/default/CMakeFiles/D111_default_default_XC8_compile.dir
+C:/Users/star/OneDrive/Desktop/Electriic_Water_Heater/_build/D111/default/CMakeFiles/D111_default_image_MM3qGI_j.dir
+C:/Users/star/OneDrive/Desktop/Electriic_Water_Heater/_build/D111/default/CMakeFiles/edit_cache.dir
+C:/Users/star/OneDrive/Desktop/Electriic_Water_Heater/_build/D111/default/CMakeFiles/rebuild_cache.dir

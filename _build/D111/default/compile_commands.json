@@ -1,0 +1,56 @@
+[
+{
+  "directory": "C:/Users/star/OneDrive/Desktop/Electriic_Water_Heater/_build/D111/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__ATmega32A__ -c -mcpu=ATmega32A -x c -mdfp=C:/Users/star/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8 -Wl,--gc-sections -O0 -ffunction-sections -fdata-sections -fshort-enums -funsigned-char -funsigned-bitfields -Wall -gdwarf-3 -mno-const-data-in-progmem -o CMakeFiles\\D111_default_default_XC8_compile.dir\\C_\\Users\\star\\OneDrive\\Desktop\\Electriic_Water_Heater\\HAL\\BUTTON\\BUTTON.c.o -c C:\\Users\\star\\OneDrive\\Desktop\\Electriic_Water_Heater\\HAL\\BUTTON\\BUTTON.c",
+  "file": "C:/Users/star/OneDrive/Desktop/Electriic_Water_Heater/HAL/BUTTON/BUTTON.c",
+  "output": "C:/Users/star/OneDrive/Desktop/Electriic_Water_Heater/_build/D111/default/CMakeFiles/D111_default_default_XC8_compile.dir/C_/Users/star/OneDrive/Desktop/Electriic_Water_Heater/HAL/BUTTON/BUTTON.c.o"
+},
+{
+  "directory": "C:/Users/star/OneDrive/Desktop/Electriic_Water_Heater/_build/D111/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__ATmega32A__ -c -mcpu=ATmega32A -x c -mdfp=C:/Users/star/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8 -Wl,--gc-sections -O0 -ffunction-sections -fdata-sections -fshort-enums -funsigned-char -funsigned-bitfields -Wall -gdwarf-3 -mno-const-data-in-progmem -o CMakeFiles\\D111_default_default_XC8_compile.dir\\C_\\Users\\star\\OneDrive\\Desktop\\Electriic_Water_Heater\\HAL\\LEDS\\LED.c.o -c C:\\Users\\star\\OneDrive\\Desktop\\Electriic_Water_Heater\\HAL\\LEDS\\LED.c",
+  "file": "C:/Users/star/OneDrive/Desktop/Electriic_Water_Heater/HAL/LEDS/LED.c",
+  "output": "C:/Users/star/OneDrive/Desktop/Electriic_Water_Heater/_build/D111/default/CMakeFiles/D111_default_default_XC8_compile.dir/C_/Users/star/OneDrive/Desktop/Electriic_Water_Heater/HAL/LEDS/LED.c.o"
+},
+{
+  "directory": "C:/Users/star/OneDrive/Desktop/Electriic_Water_Heater/_build/D111/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__ATmega32A__ -c -mcpu=ATmega32A -x c -mdfp=C:/Users/star/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8 -Wl,--gc-sections -O0 -ffunction-sections -fdata-sections -fshort-enums -funsigned-char -funsigned-bitfields -Wall -gdwarf-3 -mno-const-data-in-progmem -o CMakeFiles\\D111_default_default_XC8_compile.dir\\C_\\Users\\star\\OneDrive\\Desktop\\Electriic_Water_Heater\\HAL\\LM35\\LM35.c.o -c C:\\Users\\star\\OneDrive\\Desktop\\Electriic_Water_Heater\\HAL\\LM35\\LM35.c",
+  "file": "C:/Users/star/OneDrive/Desktop/Electriic_Water_Heater/HAL/LM35/LM35.c",
+  "output": "C:/Users/star/OneDrive/Desktop/Electriic_Water_Heater/_build/D111/default/CMakeFiles/D111_default_default_XC8_compile.dir/C_/Users/star/OneDrive/Desktop/Electriic_Water_Heater/HAL/LM35/LM35.c.o"
+},
+{
+  "directory": "C:/Users/star/OneDrive/Desktop/Electriic_Water_Heater/_build/D111/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__ATmega32A__ -c -mcpu=ATmega32A -x c -mdfp=C:/Users/star/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8 -Wl,--gc-sections -O0 -ffunction-sections -fdata-sections -fshort-enums -funsigned-char -funsigned-bitfields -Wall -gdwarf-3 -mno-const-data-in-progmem -o CMakeFiles\\D111_default_default_XC8_compile.dir\\C_\\Users\\star\\OneDrive\\Desktop\\Electriic_Water_Heater\\HAL\\SEGMENT\\SEG.C.o -c C:\\Users\\star\\OneDrive\\Desktop\\Electriic_Water_Heater\\HAL\\SEGMENT\\SEG.C",
+  "file": "C:/Users/star/OneDrive/Desktop/Electriic_Water_Heater/HAL/SEGMENT/SEG.C",
+  "output": "C:/Users/star/OneDrive/Desktop/Electriic_Water_Heater/_build/D111/default/CMakeFiles/D111_default_default_XC8_compile.dir/C_/Users/star/OneDrive/Desktop/Electriic_Water_Heater/HAL/SEGMENT/SEG.C.o"
+},
+{
+  "directory": "C:/Users/star/OneDrive/Desktop/Electriic_Water_Heater/_build/D111/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__ATmega32A__ -c -mcpu=ATmega32A -x c -mdfp=C:/Users/star/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8 -Wl,--gc-sections -O0 -ffunction-sections -fdata-sections -fshort-enums -funsigned-char -funsigned-bitfields -Wall -gdwarf-3 -mno-const-data-in-progmem -o CMakeFiles\\D111_default_default_XC8_compile.dir\\C_\\Users\\star\\OneDrive\\Desktop\\Electriic_Water_Heater\\MCAL\\ADC\\ADC.c.o -c C:\\Users\\star\\OneDrive\\Desktop\\Electriic_Water_Heater\\MCAL\\ADC\\ADC.c",
+  "file": "C:/Users/star/OneDrive/Desktop/Electriic_Water_Heater/MCAL/ADC/ADC.c",
+  "output": "C:/Users/star/OneDrive/Desktop/Electriic_Water_Heater/_build/D111/default/CMakeFiles/D111_default_default_XC8_compile.dir/C_/Users/star/OneDrive/Desktop/Electriic_Water_Heater/MCAL/ADC/ADC.c.o"
+},
+{
+  "directory": "C:/Users/star/OneDrive/Desktop/Electriic_Water_Heater/_build/D111/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__ATmega32A__ -c -mcpu=ATmega32A -x c -mdfp=C:/Users/star/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8 -Wl,--gc-sections -O0 -ffunction-sections -fdata-sections -fshort-enums -funsigned-char -funsigned-bitfields -Wall -gdwarf-3 -mno-const-data-in-progmem -o CMakeFiles\\D111_default_default_XC8_compile.dir\\C_\\Users\\star\\OneDrive\\Desktop\\Electriic_Water_Heater\\MCAL\\DIO\\DIO.c.o -c C:\\Users\\star\\OneDrive\\Desktop\\Electriic_Water_Heater\\MCAL\\DIO\\DIO.c",
+  "file": "C:/Users/star/OneDrive/Desktop/Electriic_Water_Heater/MCAL/DIO/DIO.c",
+  "output": "C:/Users/star/OneDrive/Desktop/Electriic_Water_Heater/_build/D111/default/CMakeFiles/D111_default_default_XC8_compile.dir/C_/Users/star/OneDrive/Desktop/Electriic_Water_Heater/MCAL/DIO/DIO.c.o"
+},
+{
+  "directory": "C:/Users/star/OneDrive/Desktop/Electriic_Water_Heater/_build/D111/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__ATmega32A__ -c -mcpu=ATmega32A -x c -mdfp=C:/Users/star/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8 -Wl,--gc-sections -O0 -ffunction-sections -fdata-sections -fshort-enums -funsigned-char -funsigned-bitfields -Wall -gdwarf-3 -mno-const-data-in-progmem -o CMakeFiles\\D111_default_default_XC8_compile.dir\\C_\\Users\\star\\OneDrive\\Desktop\\Electriic_Water_Heater\\MCAL\\EEPROM\\EEPROM.c.o -c C:\\Users\\star\\OneDrive\\Desktop\\Electriic_Water_Heater\\MCAL\\EEPROM\\EEPROM.c",
+  "file": "C:/Users/star/OneDrive/Desktop/Electriic_Water_Heater/MCAL/EEPROM/EEPROM.c",
+  "output": "C:/Users/star/OneDrive/Desktop/Electriic_Water_Heater/_build/D111/default/CMakeFiles/D111_default_default_XC8_compile.dir/C_/Users/star/OneDrive/Desktop/Electriic_Water_Heater/MCAL/EEPROM/EEPROM.c.o"
+},
+{
+  "directory": "C:/Users/star/OneDrive/Desktop/Electriic_Water_Heater/_build/D111/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__ATmega32A__ -c -mcpu=ATmega32A -x c -mdfp=C:/Users/star/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8 -Wl,--gc-sections -O0 -ffunction-sections -fdata-sections -fshort-enums -funsigned-char -funsigned-bitfields -Wall -gdwarf-3 -mno-const-data-in-progmem -o CMakeFiles\\D111_default_default_XC8_compile.dir\\C_\\Users\\star\\OneDrive\\Desktop\\Electriic_Water_Heater\\MCAL\\TIMER0\\TIMER0.c.o -c C:\\Users\\star\\OneDrive\\Desktop\\Electriic_Water_Heater\\MCAL\\TIMER0\\TIMER0.c",
+  "file": "C:/Users/star/OneDrive/Desktop/Electriic_Water_Heater/MCAL/TIMER0/TIMER0.c",
+  "output": "C:/Users/star/OneDrive/Desktop/Electriic_Water_Heater/_build/D111/default/CMakeFiles/D111_default_default_XC8_compile.dir/C_/Users/star/OneDrive/Desktop/Electriic_Water_Heater/MCAL/TIMER0/TIMER0.c.o"
+},
+{
+  "directory": "C:/Users/star/OneDrive/Desktop/Electriic_Water_Heater/_build/D111/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__ATmega32A__ -c -mcpu=ATmega32A -x c -mdfp=C:/Users/star/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8 -Wl,--gc-sections -O0 -ffunction-sections -fdata-sections -fshort-enums -funsigned-char -funsigned-bitfields -Wall -gdwarf-3 -mno-const-data-in-progmem -o CMakeFiles\\D111_default_default_XC8_compile.dir\\C_\\Users\\star\\OneDrive\\Desktop\\Electriic_Water_Heater\\main.c.o -c C:\\Users\\star\\OneDrive\\Desktop\\Electriic_Water_Heater\\main.c",
+  "file": "C:/Users/star/OneDrive/Desktop/Electriic_Water_Heater/main.c",
+  "output": "C:/Users/star/OneDrive/Desktop/Electriic_Water_Heater/_build/D111/default/CMakeFiles/D111_default_default_XC8_compile.dir/C_/Users/star/OneDrive/Desktop/Electriic_Water_Heater/main.c.o"
+}
+]
